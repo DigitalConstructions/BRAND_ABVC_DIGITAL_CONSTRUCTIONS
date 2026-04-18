@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Guidelines | ABVC Digital Constructions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --white: #ffffff;
+            --black: #000000;
+            --deep:  #0a0a0a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #222;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        .page {
+            width: 210mm;
+            height: 297mm;
+            margin: 20px auto;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 30mm 25mm;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            background-size: cover;
+            background-position: center;
+        }
+
+        @media print {
+            body { background: none; display: block; }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                break-after: page;
+                break-inside: avoid;
+            }
+        }
+
+        /* Temas de Fondo */
+        .bg-white { background-color: var(--white); color: var(--black); }
+        .bg-black { background-color: var(--black); color: var(--white); }
+        .bg-deep  { background-color: var(--deep); color: var(--white); }
+
+        /* Tipografía */
+        .brand-abvc {
+            font-weight: 900;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+        .brand-subtitle {
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+        }
+        .section-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            border-bottom: 3px solid currentColor;
+            padding-bottom: 15px;
+            line-height: 1.1;
+        }
+        
+        .number-tag {
+            font-size: 2.5rem;
+            font-weight: 300;
+            opacity: 0.2;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .long-text {
+            font-size: 1rem;
+            line-height: 1.8;
+            font-weight: 400;
+            opacity: 0.9;
+            text-align: justify;
+        }
+
+        .column-text {
+            column-count: 2;
+            column-gap: 40px;
+        }
+
+        .rounded-img {
+            border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            max-width: 100%;
+            object-fit: cover;
+        }
+
+        .bg-white .rounded-img {
+            border: 1px solid #eee;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+        }
+
+        .asset-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 25px;
+            padding: 40px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .bg-white .asset-card {
+            background: #fafafa;
+            border-color: #eee;
+        }
+
+        .asset-card img {
+            max-width: 90%;
+            max-height: 250px;
+            object-fit: contain;
+            margin-bottom: 30px;
+        }
+
+        .asset-info {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            opacity: 0.5;
+            font-weight: 600;
+        }
+
+        .footer-page {
+            position: absolute;
+            bottom: 15mm;
+            left: 25mm;
+            right: 25mm;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            opacity: 0.25;
+            border-top: 1px solid currentColor;
+            padding-top: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+        }
+
+        .spacer-60 { margin-top: 60px; margin-bottom: 60px; }
+        .text-lead { font-size: 1.8rem; line-height: 1.5; font-weight: 300; }
+
+        .toc-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 12px 0;
+            font-size: 1.1rem;
+        }
+        .bg-white .toc-item { border-bottom-color: #eee; }
+
+    </style>
+</head>
+<body>
+
+    <!-- P01: PORTADA -->
+    <div class="page bg-black" style="justify-content: center; align-items: center; text-align: center;">
+        <div class="brand-abvc" style="font-size: 9rem;">ABVC</div>
+        <div class="brand-subtitle" style="font-size: 1.8rem;">Digital Constructions</div>
+        <div style="margin-top: 200px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px; width: 60%;">
+            <p style="letter-spacing: 0.5em; font-size: 1.1rem; font-weight: 300;">CORE ARCHITECTURE</p>
+            <p style="opacity: 0.4; font-size: 0.9rem; margin-top: 10px;">BRAND MANUAL V2.0 / 2026</p>
+        </div>
+    </div>
+
+    <!-- P02: CONTENIDO 1 -->
+    <div class="page bg-deep">
+        <span class="number-tag">01</span>
+        <h2 class="section-title">Índice I</h2>
+        <div class="spacer-60">
+            <div class="toc-item"><span>01 | Introducción Maestra</span><span>03</span></div>
+            <div class="toc-item"><span>02 | Manifiesto Estructural</span><span>04</span></div>
+            <div class="toc-item"><span>03 | El Lenguaje del Contraste</span><span>05</span></div>
+            <div class="toc-item"><span>04 | Lógica Modular y Grillas</span><span>06</span></div>
+            <div class="toc-item"><span>05 | Identidad: El Logo Primario (Black)</span><span>07</span></div>
+            <div class="toc-item"><span>06 | Especificaciones Técnicas: Logo Black</span><span>08</span></div>
+            <div class="toc-item"><span>07 | Identidad: El Logo Inverso (White)</span><span>09</span></div>
+            <div class="toc-item"><span>08 | Especificaciones Técnicas: Logo White</span><span>10</span></div>
+            <div class="toc-item"><span>09 | El Isotipo D: Geometría Sagrada</span><span>11</span></div>
+            <div class="toc-item"><span>10 | El Isotipo D: Reglas de Aire</span><span>12</span></div>
+            <div class="toc-item"><span>11 | Paleta: Pure White #FFFFFF</span><span>13</span></div>
+            <div class="toc-item"><span>12 | Paleta: Absolute Black #000000</span><span>14</span></div>
+            <div class="toc-item"><span>13 | Paleta: Deep Space #0A0A0A</span><span>15</span></div>
+            <div class="toc-item"><span>14 | Tipografía I: Inter Bold Display</span><span>16</span></div>
+            <div class="toc-item"><span>15 | Tipografía I: Métricas de Línea</span><span>17</span></div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>02</span></div>
+    </div>
+
+    <!-- P03: CONTENIDO 2 -->
+    <div class="page bg-black">
+        <span class="number-tag">02</span>
+        <h2 class="section-title">Índice II</h2>
+        <div class="spacer-60">
+            <div class="toc-item"><span>16 | Tipografía II: Inter Medium Branding</span><span>18</span></div>
+            <div class="toc-item"><span>17 | Tipografía II: Letter Spacing 25%</span><span>19</span></div>
+            <div class="toc-item"><span>18 | Guía Visual y Contexto de Marca</span><span>20</span></div>
+            <div class="toc-item"><span>19 | Ecosistema I: Iconografía de Apps</span><span>21</span></div>
+            <div class="toc-item"><span>20 | Ecosistema I: Retina Display Resol.</span><span>22</span></div>
+            <div class="toc-item"><span>21 | Ecosistema II: Ingeniería de Favicons</span><span>23</span></div>
+            <div class="toc-item"><span>22 | Ecosistema II: Grillas de 16px</span><span>24</span></div>
+            <div class="toc-item"><span>23 | Banners Web: El Espacio Hero</span><span>25</span></div>
+            <div class="toc-item"><span>24 | Banners Web: Seccionamiento Rítmico</span><span>26</span></div>
+            <div class="toc-item"><span>25 | Social Media: El Cuadro Universal</span><span>27</span></div>
+            <div class="toc-item"><span>26 | SEO & Open Graph: Arquitectura Meta</span><span>28</span></div>
+            <div class="toc-item"><span>27 | Exportaciones: Lógica de Formatos</span><span>29</span></div>
+            <div class="toc-item"><span>28 | Calidad y Compresión Algorítmica</span><span>30</span></div>
+            <div class="toc-item"><span>29 | Arquitectura de Archivos y Naming</span><span>31</span></div>
+            <div class="toc-item"><span>30 | Conclusión y Marco Legal</span><span>32</span></div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>03</span></div>
+    </div>
+
+    <!-- P04: INTRODUCCIÓN -->
+    <div class="page bg-white">
+        <span class="number-tag">01</span>
+        <h2 class="section-title">Introducción</h2>
+        <p class="text-lead spacer-60">Este documento no es opcional. Es el plano maestro de una construcción que no admite errores de cálculo.</p>
+        <div class="long-text">
+            <p>Bienvenidos al ecosistema ABVC Digital Constructions. En el mundo de la ingeniería y el desarrollo de software, existe una ley inmutable: la calidad de la estructura determina la longevidad del edificio. Nuestra marca no es diferente. Hemos creado este manual para asegurar que cada píxel, cada línea de código y cada activo visual mantenga la integridad arquitectónica de nuestra visión.</p>
+            <p style="margin-top: 30px;">A lo largo de las siguientes páginas, desglosaremos los componentes atómicos que dan vida a ABVC. Desde la tipografía Inter, elegida por su precisión geométrica, hasta nuestra paleta monocromática estricta, cada decisión ha sido tomada para proyectar una imagen de autoridad, sobriedad y vanguardismo tecnológico.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>04</span></div>
+    </div>
+
+    <!-- P05: MANIFIESTO -->
+    <div class="page bg-deep">
+        <span class="number-tag">02</span>
+        <h2 class="section-title">El Manifiesto</h2>
+        <div class="long-text" style="font-size: 1.1rem;">
+            <p style="margin-bottom: 30px;">Creemos que el diseño moderno está contaminado por el ruido. Los gradientes, las sombras excesivas y los colores decorativos son, a menudo, intentos desesperados de ocultar una falta de estructura. En ABVC, abrazamos la desnudez estética.</p>
+            <p style="margin-bottom: 30px;">Nuestra marca es binaria. Funciona como el código fuente que corre en nuestros servidores: es encendido o apagado, es blanco o es negro. Este contraste violento y honesto es nuestra firma. No intentamos agradar a través de la suavidad, sino impresionar a través de la precisión.</p>
+            <p>Denominarnos "Digital Constructions" es una declaración de intenciones. Tratamos el diseño web como si fuera ingeniería civil. Un botón no es solo un elemento clickable; es un componente estructural que debe soportar la carga visual del resto de la interfaz. Este manual enseña a construir con esos componentes.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>05</span></div>
+    </div>
+
+    <!-- P06: LOGO BLACK DISPLAY -->
+    <div class="page bg-white">
+        <span class="number-tag">04</span>
+        <h2 class="section-title">Logo Primario</h2>
+        <div class="asset-card spacer-60">
+            <img src="04_Exports/PNG/abvc-logo-primary-black-2000x600(alta calidad).png" alt="Logo Primary Black">
+            <div class="asset-info">ABVC-LOGO-PRIMARY-BLACK.PNG (300DPI)</div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>06</span></div>
+    </div>
+
+    <!-- P07: LOGO BLACK SPECS -->
+    <div class="page bg-white">
+        <span class="number-tag">05</span>
+        <h2 class="section-title">Especificaciones</h2>
+        <div class="long-text">
+            <p>El logotipo primario en negro absoluto (#000000) es nuestra firma institucional más potente. Debe utilizarse exclusivamente sobre fondos blancos limpios o grises extremadamente tenues que no compitan con su peso visual.</p>
+            <p style="margin-top: 30px;"><strong>Regla de Oro:</strong> El logotipo no debe someterse a ningún tipo de distorsión. El uso de efectos de "drop shadow" en CSS o Photoshop está estrictamente prohibido. La fuerza de la marca reside en su relación directa con el plano de fondo. No necesita elevarse artificialmente; su contraste es su elevación.</p>
+            <p style="margin-top: 30px;">Para implementaciones web, el archivo SVG es el único formato aceptado. El código del SVG debe estar purgado de capas ocultas o metadatos de programas de ilustración para garantizar una carga de red inferior a los 1.5 KB.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>07</span></div>
+    </div>
+
+    <!-- P08: LOGO WHITE DISPLAY -->
+    <div class="page bg-black">
+        <span class="number-tag">06</span>
+        <h2 class="section-title">Logo Inverso</h2>
+        <div class="asset-card spacer-60">
+            <img src="04_Exports/PNG/abvc-logo-primary-white-2000x600(alta calidad).png" alt="Logo Primary White">
+            <div class="asset-info">ABVC-LOGO-PRIMARY-WHITE.PNG (300DPI)</div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>08</span></div>
+    </div>
+
+    <!-- P09: LOGO WHITE SPECS -->
+    <div class="page bg-black">
+        <span class="number-tag">07</span>
+        <h2 class="section-title">Contextos Oscuros</h2>
+        <div class="long-text">
+            <p>La versión blanca (#FFFFFF) es la respuesta a la necesidad de interfaces inmersivas. En ABVC entendemos que el "Dark Mode" no es una tendencia, sino una herramienta de eficiencia para el usuario intensivo de tecnología.</p>
+            <p style="margin-top: 30px;">Cuando el fondo dominante es negro absoluto o nuestro tono "Deep Space" (#0A0A0A), el logo blanco debe brillar con autoridad. No se permite el uso de opacidades. El color debe ser 100% sólido para cortar la oscuridad de la pantalla con la misma precisión de un láser.</p>
+            <p style="margin-top: 30px;">En impresiones físicas de alta fidelidad (folletos premium, uniformes), se recomienda el uso de tintas planas o estampado en caliente (foil) para que el color blanco mantenga su pureza contra el tejido o papel oscuro, evitando el sangrado visual de las fibras.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>09</span></div>
+    </div>
+
+    <!-- P10: ISOTYPE DISPLAY -->
+    <div class="page bg-deep">
+        <span class="number-tag">08</span>
+        <h2 class="section-title">El Isotipo D</h2>
+        <div class="asset-card spacer-60">
+            <img src="04_Exports/PNG/abvc-isotype-white-512x512.png" alt="Isotype D White">
+            <div class="asset-info">ABVC-ISOTYPE-WHITE.SVG (MATRIX 1:1)</div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>10</span></div>
+    </div>
+
+    <!-- P11: ISOTYPE SPECS -->
+    <div class="page bg-deep">
+        <span class="number-tag">09</span>
+        <h2 class="section-title">Geometría de la D</h2>
+        <div class="long-text">
+            <p>La "D" es la síntesis de "Digital". Es un elemento geométrico cerrado que simboliza la estructura, la seguridad y la robustez de nuestras construcciones. Se utiliza como avatar independiente en perfiles sociales y como icono de sistema en aplicaciones móviles.</p>
+            <p style="margin-top: 30px;"><strong>Área de Protección:</strong> El isotipo requiere un aire de seguridad de al menos el 25% de su tamaño total en todos sus lados. Ningún elemento de texto o gráfico debe invadir este perímetro. Es un sello de calidad que debe respirar por sí mismo.</p>
+            <p style="margin-top: 30px;">En interfaces de usuario reducidas, como un botón flotante, la "D" debe estar centrada ópticamente, no solo matemáticamente, para asegurar que su peso visual se sienta equilibrado frente al ojo humano.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>11</span></div>
+    </div>
+
+    <!-- P12: WHITE COLOR -->
+    <div class="page bg-white">
+        <span class="number-tag">10</span>
+        <h2 class="section-title">#FFFFFF</h2>
+        <div style="height: 200px; background: #fff; border: 1px solid #ddd; border-radius: 25px; margin-bottom: 40px;"></div>
+        <div class="long-text">
+            <p>El Blanco Puro es el lienzo de la marca. No es "casi blanco" ni "blanco hueso". Es el valor hexadecimal #FFFFFF absoluto. Representa la limpieza del código bien escrito y la claridad de una interfaz sin bugs.</p>
+            <p style="margin-top: 30px;">En el diseño de interfaces web de ABVC, el blanco se utiliza para generar "White Space". Este espacio no es desperdicio; es un componente funcional que reduce la carga cognitiva del usuario y permite que la tipografía Bold se exprese con toda su fuerza.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>12</span></div>
+    </div>
+
+    <!-- P13: BLACK COLOR -->
+    <div class="page bg-black">
+        <span class="number-tag">11</span>
+        <h2 class="section-title">#000000</h2>
+        <div style="height: 200px; background: #000; border: 1px solid #333; border-radius: 25px; margin-bottom: 40px;"></div>
+        <div class="long-text">
+            <p>El Negro Absoluto es la estructura. Es el cimiento sobre el cual construimos nuestras secciones. Se utiliza para barras de navegación superiores, pies de página y bloques de texto que requieren una autoridad máxima.</p>
+            <p style="margin-top: 30px;">A nivel psicológico, el uso de #000000 transmite una sensación de lujo tecnológico y seriedad corporativa. En aplicaciones móviles, los fondos negros ayudan a ahorrar energía en pantallas OLED, alineando nuestra estética con la eficiencia energética del código moderno.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>13</span></div>
+    </div>
+
+    <!-- P14: TYPOGRAPHY BOLD -->
+    <div class="page bg-white">
+        <span class="number-tag">12</span>
+        <h2 class="section-title">Inter Bold</h2>
+        <div class="asset-card spacer-60">
+            <div class="brand-abvc" style="font-size: 6rem;">ABVC</div>
+            <div class="asset-info">WEIGHT: 900 (HEAVY BOLD)</div>
+        </div>
+        <div class="long-text">
+            <p>Inter es una fuente de código abierto diseñada para la pantalla. Su arquitectura es puramente funcional. Posee formas de letras neutrales y una gran altura de la x, lo que la hace excepcionalmente legible en tamaños pequeños, pero su verdadera gloria aparece en los títulos Bold que encabezan nuestras secciones.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>14</span></div>
+    </div>
+
+    <!-- P15: LINE HEIGHT -->
+    <div class="page bg-white">
+        <span class="number-tag">13</span>
+        <h2 class="section-title">Líneas de Impacto</h2>
+        <div class="long-text spacer-60">
+            <p>La tipografía Bold de ABVC debe respirar. Exigimos un interlineado (Line Height) de entre el 25% y el 38% del tamaño de la fuente. Por ejemplo, para un título de 100px, el line-height debe configurarse entre 125px y 138px.</p>
+            <p style="margin-top: 30px;">Esta regla técnica evita que los caracteres se toquen y permite que cada letra se perciba como un bloque individual de construcción. En el desarrollo CSS, esto se traduce en `line-height: 1.3;`. Una tipografía apretada es señal de una marca estresada; una tipografía con aire es señal de una marca en control.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>15</span></div>
+    </div>
+
+    <!-- P16: TYPOGRAPHY MEDIUM -->
+    <div class="page bg-black">
+        <span class="number-tag">14</span>
+        <h2 class="section-title">Inter Medium</h2>
+        <div class="asset-card spacer-60" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1);">
+            <div class="brand-subtitle" style="font-size: 2.5rem;">Digital Constructions</div>
+            <div class="asset-info">WEIGHT: 500 (MEDIUM)</div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>16</span></div>
+    </div>
+
+    <!-- P17: LETTER SPACING -->
+    <div class="page bg-black">
+        <span class="number-tag">17</span>
+        <h2 class="section-title">Espacio Extendido</h2>
+        <div class="long-text spacer-60">
+            <p>Para la frase descriptiva "Digital Constructions", aplicamos un espaciado de letras (Letter Spacing) del 25% (o `0.25em`). Este espaciado extremo es lo que otorga a nuestra marca su carácter arquitectónico.</p>
+            <p style="margin-top: 30px;">Este aire horizontal compensa el peso de la tipografía Medium y crea un equilibrio visual perfecto al colocarse debajo de las siglas Bold de ABVC. Es una técnica de diseño que proyecta expansión y horizonte, similar a la vista desde un edificio de alta tecnología.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>17</span></div>
+    </div>
+
+    <!-- P18: VISUAL GUIDE -->
+    <div class="page bg-deep">
+        <span class="number-tag">16</span>
+        <h2 class="section-title">Manual Visual</h2>
+        <img src="05_Source/Visual_Guide_BN.png" class="rounded-img spacer-60" style="height: 450px; width: 100%;" alt="Moodboard">
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>18</span></div>
+    </div>
+
+    <!-- P19: APP ICONS -->
+    <div class="page bg-black">
+        <span class="number-tag">17</span>
+        <h2 class="section-title">Iconografía Móvil</h2>
+        <div class="grid-2 spacer-60">
+            <div class="asset-card"><img src="04_Exports/PNG/abvc-app-black-512.png" alt="App Black"><div class="asset-info">ANDROID/IOS 512PX</div></div>
+            <div class="asset-card"><img src="04_Exports/PNG/abvc-app-white-512.png" style="background:#000; border-radius:15px; padding:10px;" alt="App White"><div class="asset-info">APP STORE DARK 512PX</div></div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>19</span></div>
+    </div>
+
+    <!-- P20: FAVICONS -->
+    <div class="page bg-white">
+        <span class="number-tag">18</span>
+        <h2 class="section-title">Favicons</h2>
+        <div class="grid-3 spacer-60">
+            <div class="asset-card"><img src="04_Exports/PNG/favicon-black-48.png" style="width: 48px;" alt="48"><div class="asset-info">48x48</div></div>
+            <div class="asset-card"><img src="04_Exports/PNG/favicon-black-32.png" style="width: 32px;" alt="32"><div class="asset-info">32x32</div></div>
+            <div class="asset-card"><img src="04_Exports/PNG/favicon-black-16.png" style="width: 16px;" alt="16"><div class="asset-info">16x16</div></div>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>20</span></div>
+    </div>
+
+    <!-- P21: WEB BANNERS HERO -->
+    <div class="page bg-deep">
+        <span class="number-tag">19</span>
+        <h2 class="section-title">Web Hero</h2>
+        <img src="04_Exports/PNG/abvc-hero-black-1920x1080.png" class="rounded-img spacer-60" style="width: 100%; height: 350px;" alt="Hero">
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>21</span></div>
+    </div>
+
+    <!-- P22: WEB BANNERS SECTIONS -->
+    <div class="page bg-black">
+        <span class="number-tag">20</span>
+        <h2 class="section-title">UI Sections</h2>
+        <img src="04_Exports/PNG/abvc-section-black-1440x600.png" class="rounded-img spacer-60" style="width: 100%; height: 250px;" alt="Section">
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>22</span></div>
+    </div>
+
+    <!-- P23: SOCIAL MEDIA WHITE -->
+    <div class="page bg-white">
+        <span class="number-tag">21</span>
+        <h2 class="section-title">Social Content</h2>
+        <img src="04_Exports/PNG/abvc-social-white-1080x1080.png.png" class="rounded-img spacer-40" style="height: 480px; width: 480px; margin: 0 auto;" alt="Social White">
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>23</span></div>
+    </div>
+
+    <!-- P24: SOCIAL MEDIA BLACK -->
+    <div class="page bg-black">
+        <span class="number-tag">22</span>
+        <h2 class="section-title">Social Content</h2>
+        <img src="04_Exports/PNG/abvc-social-black-1080x1080.png.png" class="rounded-img spacer-40" style="height: 480px; width: 480px; margin: 0 auto;" alt="Social Black">
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>24</span></div>
+    </div>
+
+    <!-- P25: SEO & OG -->
+    <div class="page bg-deep">
+        <span class="number-tag">23</span>
+        <h2 class="section-title">Meta & SEO</h2>
+        <div class="long-text spacer-60">
+            <p>El SEO es la ingeniería de tráfico. Nuestra marca debe proyectarse correctamente en los resultados de búsqueda y previsualizaciones de enlaces sociales (Open Graph).</p>
+            <p style="margin-top: 30px;">Utilizamos banners de 1200x630px configurados en las cabeceras HTML para que cuando se comparta un enlace en WhatsApp, Slack o LinkedIn, la marca ABVC se presente con la nitidez y el contraste que la definen. Una metadata sin imagen es una construcción sin señalética.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>25</span></div>
+    </div>
+
+    <!-- P26: EXPORT SVG -->
+    <div class="page bg-white">
+        <span class="number-tag">24</span>
+        <h2 class="section-title">SVG Engine</h2>
+        <div class="long-text spacer-60">
+            <p>El formato SVG es el alma de nuestra entrega digital. Al ser matemático, permite que nuestros logos se escalen desde el tamaño de un píxel hasta el de una fachada de edificio sin perder definición.</p>
+            <p style="margin-top: 30px;">Exigimos que todos los SVG entregados estén optimizados para web. Esto significa eliminar cualquier código redundante, nombres de clases genéricos y metadatos de programas de diseño. El SVG debe ser código puro, legible y ligero para una ejecución perfecta en el navegador.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>26</span></div>
+    </div>
+
+    <!-- P27: EXPORT WEBP -->
+    <div class="page bg-black">
+        <span class="number-tag">25</span>
+        <h2 class="section-title">WebP Performance</h2>
+        <div class="long-text spacer-60">
+            <p>Para imágenes ricas y banners, el formato WebP es el estándar de ABVC. Desarrollado por Google, ofrece una compresión superior a PNG y JPG sin pérdida de calidad aparente.</p>
+            <p style="margin-top: 30px;">Al usar WebP, reducimos los tiempos de carga de nuestras "Digital Constructions" en un 40-70%. Una web rápida es una web profesional. No permitimos que el peso de las imágenes ralentice la estructura de nuestros portales.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>27</span></div>
+    </div>
+
+    <!-- P28: ARQUITECTURA -->
+    <div class="page bg-deep">
+        <span class="number-tag">26</span>
+        <h2 class="section-title">Arquitectura File</h2>
+        <div class="long-text spacer-60">
+            <p>La carpeta <strong>04_Exports</strong> está organizada por tipo de archivo para facilitar la vida al desarrollador. El sistema de nombres es semántico:</p>
+            <p style="margin-top: 20px; font-family: monospace; font-size: 0.8rem; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px;">
+                abvc-[activo]-[variante]-[resolución].png
+            </p>
+            <p style="margin-top: 30px;">Este sistema de "Naming" permite que cualquier script de automatización o desarrollador encuentre el activo necesario en milisegundos. La organización de archivos es el reflejo de la organización mental de la marca.</p>
+        </div>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>28</span></div>
+    </div>
+
+    <!-- P29: CONCLUSIÓN -->
+    <div class="page bg-white" style="justify-content: center; align-items: center; text-align: center;">
+        <span class="number-tag">27</span>
+        <div class="brand-abvc" style="font-size: 5rem; margin-bottom: 30px;">ABVC</div>
+        <p class="text-lead" style="max-width: 500px;">La construcción digital ha comenzado. Estas reglas son los cimientos de nuestra catedral tecnológica.</p>
+        <p style="margin-top: 60px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3em;">OFICIAL MANUAL • END</p>
+        <div class="footer-page"><span>ABVC Brand Manual</span><span>29</span></div>
+    </div>
+
+</body>
+</html>
